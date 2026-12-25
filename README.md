@@ -7,12 +7,12 @@ An interactive two-page Power BI dashboard analyzing 13 months of personal Phone
 ## Dashboard Previews
 
 ### 1. Executive Overview
-![Executive Overview](<img width="1452" height="745" alt="Screenshot 2026-12-25 124440" src="https://github.com/user-attachments/assets/8ac6b5e0-5369-4314-a2a1-8794d2d2de45" />
+![Executive Overview](C:\Users\aitad\OneDrive\Pictures\Screenshots
 )
 *Tracks headline KPIs, monthly spending trends, Needs vs. Wants split, and top spending categories with interactive slicers for Month and Budget Bucket.*
 
 ### 2. Silent Drains & Spending Behaviour
-![Silent Drains](<img width="1407" height="750" alt="Screenshot 2026-12-25 124505" src="https://github.com/user-attachments/assets/3625460a-2b1a-455b-a331-c7cf70ae91f5" />
+![Silent Drains](C:\Users\aitad\OneDrive\Pictures\Screenshots
 )
 *Highlights small, frequent "silent drain" transactions, peak spending hours, day-of-week patterns, and weekday vs. weekend behaviour.*
 
