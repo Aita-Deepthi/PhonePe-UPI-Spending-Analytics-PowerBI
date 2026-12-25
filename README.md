@@ -7,14 +7,15 @@ An interactive two-page Power BI dashboard analyzing 13 months of personal Phone
 ## Dashboard Previews
 
 ### 1. Executive Overview
-![Executive Overview]
+<img width="1452" height="745" alt="page1_overview" src="https://github.com/user-attachments/assets/e9098138-c7ba-4c23-adaa-fa51a79e7b5e" />
+
 *Tracks headline KPIs, monthly spending trends, Needs vs. Wants split, and top spending categories with interactive slicers for Month and Budget Bucket.*
-<img width="1407" height="750" alt="page2_silent_drains png" src="https://github.com/user-attachments/assets/4062530e-6275-4150-8cc5-a990fd0231fa" />
 
 ### 2. Silent Drains & Spending Behaviour
-![Silent Drains]
+<img width="1407" height="750" alt="page2_silent_drains" src="https://github.com/user-attachments/assets/4062530e-6275-4150-8cc5-a990fd0231fa" />
+
 *Highlights small, frequent "silent drain" transactions, peak spending hours, day-of-week patterns, and weekday vs. weekend behaviour.*
-<img width="1452" height="745" alt="page1_overview png" src="https://github.com/user-attachments/assets/e9098138-c7ba-4c23-adaa-fa51a79e7b5e" />
+
 ---
 
 ## Key Insights (Dec 2025 – Dec 2026)
@@ -37,10 +38,9 @@ An interactive two-page Power BI dashboard analyzing 13 months of personal Phone
 
 ## Repository Structure
 ```text
-├── PhonePe_UPI_Analytics.pbix          # Power BI Desktop dashboard file
-├── Cleaned_PhonePe_PowerBI.csv         # Anonymized transaction dataset
-├── PhonePe_Clean_Light_Executive.json  # Custom Power BI theme file
-├── images/
+├── Executive Overview.pbix       # Power BI Desktop dashboard file
+├── Cleaned_PhonePe_PowerBI.csv   # Anonymized transaction dataset
+├── images/                       # Dashboard preview screenshots
 │   ├── page1_overview.png
 │   └── page2_silent_drains.png
 └── README.md
