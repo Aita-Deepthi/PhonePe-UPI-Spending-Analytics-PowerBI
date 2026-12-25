@@ -7,13 +7,11 @@ An interactive two-page Power BI dashboard analyzing 13 months of personal Phone
 ## Dashboard Previews
 
 ### 1. Executive Overview
-![Executive Overview](C:\Users\aitad\OneDrive\Pictures\Screenshots
-)
+![Executive Overview](images/page1_overview.png)
 *Tracks headline KPIs, monthly spending trends, Needs vs. Wants split, and top spending categories with interactive slicers for Month and Budget Bucket.*
 
 ### 2. Silent Drains & Spending Behaviour
-![Silent Drains](C:\Users\aitad\OneDrive\Pictures\Screenshots
-)
+![Silent Drains](images/page2_silent_drains.png)
 *Highlights small, frequent "silent drain" transactions, peak spending hours, day-of-week patterns, and weekday vs. weekend behaviour.*
 
 ---
@@ -38,9 +36,9 @@ An interactive two-page Power BI dashboard analyzing 13 months of personal Phone
 
 ## Repository Structure
 ```text
-├── PhonePe_UPI_Analytics.pbix       # Power BI Desktop dashboard file
-├── Cleaned_PhonePe_PowerBI.csv      # Anonymized transaction dataset
-├── PhonePe_Clean_Light_Executive.json # Custom Power BI theme file
+├── PhonePe_UPI_Analytics.pbix          # Power BI Desktop dashboard file
+├── Cleaned_PhonePe_PowerBI.csv         # Anonymized transaction dataset
+├── PhonePe_Clean_Light_Executive.json  # Custom Power BI theme file
 ├── images/
 │   ├── page1_overview.png
 │   └── page2_silent_drains.png
