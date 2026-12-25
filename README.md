@@ -1,5 +1,3 @@
-<img width="1407" height="750" alt="page2_silent_drains png" src="https://github.com/user-attachments/assets/4062530e-6275-4150-8cc5-a990fd0231fa" />
-<img width="1452" height="745" alt="page1_overview png" src="https://github.com/user-attachments/assets/e9098138-c7ba-4c23-adaa-fa51a79e7b5e" />
 # PhonePe UPI Personal Finance & Spending Analytics (Power BI)
 
 An interactive two-page Power BI dashboard analyzing 13 months of personal PhonePe UPI transaction data (**Dec 2025 – Dec 2026**) to uncover spending trends, **Needs vs. Wants** allocation, and **"Silent Drains"** (small, frequent payments that quietly add up over time).
@@ -9,13 +7,14 @@ An interactive two-page Power BI dashboard analyzing 13 months of personal Phone
 ## Dashboard Previews
 
 ### 1. Executive Overview
-![Executive Overview](images/page1_overview.png)
+![Executive Overview]
 *Tracks headline KPIs, monthly spending trends, Needs vs. Wants split, and top spending categories with interactive slicers for Month and Budget Bucket.*
+<img width="1407" height="750" alt="page2_silent_drains png" src="https://github.com/user-attachments/assets/4062530e-6275-4150-8cc5-a990fd0231fa" />
 
 ### 2. Silent Drains & Spending Behaviour
-![Silent Drains](images/page2_silent_drains.png)
+![Silent Drains]
 *Highlights small, frequent "silent drain" transactions, peak spending hours, day-of-week patterns, and weekday vs. weekend behaviour.*
-
+<img width="1452" height="745" alt="page1_overview png" src="https://github.com/user-attachments/assets/e9098138-c7ba-4c23-adaa-fa51a79e7b5e" />
 ---
 
 ## Key Insights (Dec 2025 – Dec 2026)
